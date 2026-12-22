@@ -1,0 +1,150 @@
+{
+  "orig_db": "ssb_sf1_orig",
+  "syn_db": "ssb_sf1_dbrepro",
+  "total_queries": 13,
+  "consistent": 13,
+  "full_match": 12,
+  "join_order_match": 1,
+  "inconsistent": 0,
+  "scc_re_valid_pct": 0.45,
+  "scc_re_all_pct": 0.45,
+  "scc_valid_count": 13,
+  "jcc_re_valid_pct": 1.02,
+  "jcc_re_all_pct": 1.02,
+  "jcc_valid_count": 13,
+  "lat_re_valid_pct": 0.78,
+  "lat_re_all_pct": 0.78,
+  "lat_valid_count": 13,
+  "per_query": [
+    {
+      "query": "Q1",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 2113.833,
+      "syn_time_ms": 3006.141,
+      "scc_re": 0.0,
+      "jcc_re": 0.4994,
+      "lat_re": 1.2607
+    },
+    {
+      "query": "Q2",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 692.911,
+      "syn_time_ms": 586.968,
+      "scc_re": 0.0402,
+      "jcc_re": 0.5365,
+      "lat_re": 0.7192
+    },
+    {
+      "query": "Q3",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 683.161,
+      "syn_time_ms": 586.032,
+      "scc_re": 0.0,
+      "jcc_re": 0.44,
+      "lat_re": 0.6293
+    },
+    {
+      "query": "Q4",
+      "status": "JOIN_ORDER_MATCH",
+      "reason": "",
+      "raw_time_ms": 991.524,
+      "syn_time_ms": 1073.498,
+      "scc_re": 0.0,
+      "jcc_re": 0.4994,
+      "lat_re": 3.2767
+    },
+    {
+      "query": "Q5",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 936.515,
+      "syn_time_ms": 910.89,
+      "scc_re": 2.5247,
+      "jcc_re": 0.4943,
+      "lat_re": 0.5543
+    },
+    {
+      "query": "Q6",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 853.249,
+      "syn_time_ms": 855.698,
+      "scc_re": 0.0,
+      "jcc_re": 0.4908,
+      "lat_re": 0.3611
+    },
+    {
+      "query": "Q7",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 1245.419,
+      "syn_time_ms": 1281.493,
+      "scc_re": 0.023,
+      "jcc_re": 0.4999,
+      "lat_re": 0.4577
+    },
+    {
+      "query": "Q8",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 885.897,
+      "syn_time_ms": 909.963,
+      "scc_re": 0.0567,
+      "jcc_re": 0.4991,
+      "lat_re": 1.1423
+    },
+    {
+      "query": "Q9",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 831.087,
+      "syn_time_ms": 833.862,
+      "scc_re": 0.6302,
+      "jcc_re": 0.4957,
+      "lat_re": 0.3972
+    },
+    {
+      "query": "Q10",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 829.19,
+      "syn_time_ms": 828.008,
+      "scc_re": 2.5752,
+      "jcc_re": 0.4994,
+      "lat_re": 0.0517
+    },
+    {
+      "query": "Q11",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 1253.735,
+      "syn_time_ms": 1269.332,
+      "scc_re": 0.001,
+      "jcc_re": 4.7782,
+      "lat_re": 0.3736
+    },
+    {
+      "query": "Q12",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 1222.028,
+      "syn_time_ms": 1243.212,
+      "scc_re": 0.001,
+      "jcc_re": 1.5787,
+      "lat_re": 0.5998
+    },
+    {
+      "query": "Q13",
+      "status": "FULL_MATCH",
+      "reason": "",
+      "raw_time_ms": 918.135,
+      "syn_time_ms": 919.486,
+      "scc_re": 0.0,
+      "jcc_re": 1.948,
+      "lat_re": 0.2773
+    }
+  ]
+}

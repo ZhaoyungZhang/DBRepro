@@ -1,0 +1,2577 @@
+{
+  "orig_db": "tpch_sf10_orig",
+  "syn_db": "tpch_sf10_dbrepro",
+  "pk_fk_columns": [
+    "public.customer.c_custkey",
+    "public.customer.c_nationkey",
+    "public.lineitem.l_linenumber",
+    "public.lineitem.l_orderkey",
+    "public.lineitem.l_partkey",
+    "public.lineitem.l_suppkey",
+    "public.nation.n_nationkey",
+    "public.nation.n_regionkey",
+    "public.orders.o_custkey",
+    "public.orders.o_orderkey",
+    "public.part.p_partkey",
+    "public.partsupp.ps_partkey",
+    "public.partsupp.ps_suppkey",
+    "public.region.r_regionkey",
+    "public.supplier.s_nationkey",
+    "public.supplier.s_suppkey"
+  ],
+  "fig8": {
+    "ndv_re_pct": 5.31,
+    "ndv_re_non_pk_fk_pct": 5.11,
+    "histogram_re_pct": 24.0,
+    "histogram_re_non_pk_fk_pct": 17.55,
+    "mcv_re_pct": 8.38,
+    "mcv_re_non_pk_fk_pct": 8.87,
+    "ndv_columns_compared": 48,
+    "ndv_non_pk_fk_columns_compared": 32,
+    "histogram_columns_compared": 19,
+    "histogram_non_pk_fk_columns_compared": 7,
+    "mcv_columns_compared": 29,
+    "mcv_non_pk_fk_columns_compared": 25,
+    "ndv_details": [
+      {
+        "column": "public.lineitem.l_linenumber",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 7,
+        "syn_ndv": 13,
+        "rel_error_pct": 85.7143
+      },
+      {
+        "column": "public.lineitem.l_extendedprice",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 1351462,
+        "syn_ndv": 942000,
+        "rel_error_pct": 30.2977
+      },
+      {
+        "column": "public.customer.c_phone",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 1499963,
+        "syn_ndv": 1075894,
+        "rel_error_pct": 28.272
+      },
+      {
+        "column": "public.customer.c_acctbal",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 818834,
+        "syn_ndv": 620755,
+        "rel_error_pct": 24.1904
+      },
+      {
+        "column": "public.partsupp.ps_supplycost",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 99901,
+        "syn_ndv": 75837,
+        "rel_error_pct": 24.0878
+      },
+      {
+        "column": "public.part.p_retailprice",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 31681,
+        "syn_ndv": 26210,
+        "rel_error_pct": 17.269
+      },
+      {
+        "column": "public.orders.o_totalprice",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 11944103,
+        "syn_ndv": 10021365,
+        "rel_error_pct": 16.0978
+      },
+      {
+        "column": "public.lineitem.l_receiptdate",
+        "dataType": "date",
+        "is_pk_fk": false,
+        "orig_ndv": 2555,
+        "syn_ndv": 2380,
+        "rel_error_pct": 6.8493
+      },
+      {
+        "column": "public.lineitem.l_shipdate",
+        "dataType": "date",
+        "is_pk_fk": false,
+        "orig_ndv": 2526,
+        "syn_ndv": 2375,
+        "rel_error_pct": 5.9778
+      },
+      {
+        "column": "public.lineitem.l_commitdate",
+        "dataType": "date",
+        "is_pk_fk": false,
+        "orig_ndv": 2466,
+        "syn_ndv": 2366,
+        "rel_error_pct": 4.0552
+      },
+      {
+        "column": "public.supplier.s_acctbal",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 95588,
+        "syn_ndv": 93000,
+        "rel_error_pct": 2.7075
+      },
+      {
+        "column": "public.orders.o_orderdate",
+        "dataType": "date",
+        "is_pk_fk": false,
+        "orig_ndv": 2406,
+        "syn_ndv": 2345,
+        "rel_error_pct": 2.5353
+      },
+      {
+        "column": "public.lineitem.l_partkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 2000000,
+        "syn_ndv": 1960647,
+        "rel_error_pct": 1.9676
+      },
+      {
+        "column": "public.partsupp.ps_partkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 2000000,
+        "syn_ndv": 1960647,
+        "rel_error_pct": 1.9676
+      },
+      {
+        "column": "public.orders.o_custkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 999982,
+        "syn_ndv": 1017493,
+        "rel_error_pct": 1.7511
+      },
+      {
+        "column": "public.supplier.s_phone",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 100000,
+        "syn_ndv": 98915,
+        "rel_error_pct": 1.085
+      },
+      {
+        "column": "public.lineitem.l_suppkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 100000,
+        "syn_ndv": 99983,
+        "rel_error_pct": 0.017
+      },
+      {
+        "column": "public.partsupp.ps_suppkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 100000,
+        "syn_ndv": 99983,
+        "rel_error_pct": 0.017
+      },
+      {
+        "column": "public.lineitem.l_orderkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 15000000,
+        "syn_ndv": 14999825,
+        "rel_error_pct": 0.0012
+      },
+      {
+        "column": "public.customer.c_custkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 1500000,
+        "syn_ndv": 1500000,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.customer.c_mktsegment",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 5,
+        "syn_ndv": 5,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.customer.c_nationkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 25,
+        "syn_ndv": 25,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.lineitem.l_discount",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 11,
+        "syn_ndv": 11,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.lineitem.l_linestatus",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 2,
+        "syn_ndv": 2,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.lineitem.l_quantity",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 50,
+        "syn_ndv": 50,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.lineitem.l_returnflag",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 3,
+        "syn_ndv": 3,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.lineitem.l_shipinstruct",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 4,
+        "syn_ndv": 4,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.lineitem.l_shipmode",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 7,
+        "syn_ndv": 7,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.lineitem.l_tax",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "orig_ndv": 9,
+        "syn_ndv": 9,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.nation.n_name",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 25,
+        "syn_ndv": 25,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.nation.n_nationkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 25,
+        "syn_ndv": 25,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.nation.n_regionkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 5,
+        "syn_ndv": 5,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.orders.o_clerk",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 10000,
+        "syn_ndv": 10000,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.orders.o_orderkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 15000000,
+        "syn_ndv": 15000000,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.orders.o_orderpriority",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 5,
+        "syn_ndv": 5,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.orders.o_orderstatus",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 3,
+        "syn_ndv": 3,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.orders.o_shippriority",
+        "dataType": "int4",
+        "is_pk_fk": false,
+        "orig_ndv": 1,
+        "syn_ndv": 1,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.part.p_brand",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 25,
+        "syn_ndv": 25,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.part.p_container",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 40,
+        "syn_ndv": 40,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.part.p_mfgr",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 5,
+        "syn_ndv": 5,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.part.p_partkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 2000000,
+        "syn_ndv": 2000000,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.part.p_size",
+        "dataType": "int4",
+        "is_pk_fk": false,
+        "orig_ndv": 50,
+        "syn_ndv": 50,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.partsupp.ps_availqty",
+        "dataType": "int4",
+        "is_pk_fk": false,
+        "orig_ndv": 9999,
+        "syn_ndv": 9999,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.region.r_name",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 5,
+        "syn_ndv": 5,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.region.r_regionkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 5,
+        "syn_ndv": 5,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.supplier.s_name",
+        "dataType": "bpchar",
+        "is_pk_fk": false,
+        "orig_ndv": 100000,
+        "syn_ndv": 100000,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.supplier.s_nationkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 25,
+        "syn_ndv": 25,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.supplier.s_suppkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "orig_ndv": 100000,
+        "syn_ndv": 100000,
+        "rel_error_pct": 0.0
+      }
+    ],
+    "histogram_details": [
+      {
+        "column": "public.part.p_partkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "165..1999954",
+        "syn_range": "204..2000132",
+        "rel_error_pct": 43.9303
+      },
+      {
+        "column": "public.lineitem.l_suppkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "8..99992",
+        "syn_range": "2..99996",
+        "rel_error_pct": 39.442
+      },
+      {
+        "column": "public.supplier.s_acctbal",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "points": 99,
+        "orig_range": "-999.92..9999.72",
+        "syn_range": "-999.92..9999.62",
+        "rel_error_pct": 36.0231
+      },
+      {
+        "column": "public.partsupp.ps_suppkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "2..99999",
+        "syn_range": "13..99999",
+        "rel_error_pct": 35.1833
+      },
+      {
+        "column": "public.partsupp.ps_partkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "35..1999960",
+        "syn_range": "174..2000108",
+        "rel_error_pct": 34.6873
+      },
+      {
+        "column": "public.lineitem.l_orderkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "3169..59990818",
+        "syn_range": "7551..59998590",
+        "rel_error_pct": 29.7243
+      },
+      {
+        "column": "public.orders.o_custkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "37..1499950",
+        "syn_range": "156..1500053",
+        "rel_error_pct": 28.4185
+      },
+      {
+        "column": "public.supplier.s_suppkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "1..99999",
+        "syn_range": "1..100000",
+        "rel_error_pct": 26.235
+      },
+      {
+        "column": "public.customer.c_custkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "55..1499887",
+        "syn_range": "63..1500020",
+        "rel_error_pct": 21.1561
+      },
+      {
+        "column": "public.partsupp.ps_supplycost",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "points": 99,
+        "orig_range": "1.04..1000.00",
+        "syn_range": "1.07..999.98",
+        "rel_error_pct": 20.0927
+      },
+      {
+        "column": "public.lineitem.l_extendedprice",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "points": 99,
+        "orig_range": "932.96..103949.50",
+        "syn_range": "932.96..103846.54",
+        "rel_error_pct": 19.5661
+      },
+      {
+        "column": "public.part.p_retailprice",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "points": 99,
+        "orig_range": "902.91..2097.95",
+        "syn_range": "903.27..2097.78",
+        "rel_error_pct": 18.002
+      },
+      {
+        "column": "public.lineitem.l_partkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "133..1999960",
+        "syn_range": "169..2000134",
+        "rel_error_pct": 16.3887
+      },
+      {
+        "column": "public.orders.o_orderkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 99,
+        "orig_range": "7522..59999459",
+        "syn_range": "10944..59997224",
+        "rel_error_pct": 16.3191
+      },
+      {
+        "column": "public.partsupp.ps_availqty",
+        "dataType": "int4",
+        "is_pk_fk": false,
+        "points": 99,
+        "orig_range": "1..9999",
+        "syn_range": "1..9999",
+        "rel_error_pct": 14.8897
+      },
+      {
+        "column": "public.customer.c_acctbal",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "points": 99,
+        "orig_range": "-999.35..9999.87",
+        "syn_range": "-998.90..9999.69",
+        "rel_error_pct": 7.451
+      },
+      {
+        "column": "public.orders.o_totalprice",
+        "dataType": "numeric",
+        "is_pk_fk": false,
+        "points": 99,
+        "orig_range": "980.66..465660.27",
+        "syn_range": "986.69..465082.25",
+        "rel_error_pct": 6.8182
+      },
+      {
+        "column": "public.nation.n_nationkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 23,
+        "orig_range": "0..24",
+        "syn_range": "0..24",
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.region.r_regionkey",
+        "dataType": "int4",
+        "is_pk_fk": true,
+        "points": 3,
+        "orig_range": "0..4",
+        "syn_range": "0..4",
+        "rel_error_pct": 0.0
+      }
+    ],
+    "mcv_details": [
+      {
+        "column": "public.lineitem.l_shipmode",
+        "is_pk_fk": false,
+        "orig_mcv": 7,
+        "syn_mcv": 7,
+        "common": 7,
+        "rel_error_pct": 104.1333
+      },
+      {
+        "column": "public.lineitem.l_shipinstruct",
+        "is_pk_fk": false,
+        "orig_mcv": 4,
+        "syn_mcv": 4,
+        "common": 4,
+        "rel_error_pct": 41.4267
+      },
+      {
+        "column": "public.part.p_container",
+        "is_pk_fk": false,
+        "orig_mcv": 40,
+        "syn_mcv": 40,
+        "common": 40,
+        "rel_error_pct": 17.86
+      },
+      {
+        "column": "public.lineitem.l_linenumber",
+        "is_pk_fk": true,
+        "orig_mcv": 7,
+        "syn_mcv": 7,
+        "common": 7,
+        "rel_error_pct": 15.2367
+      },
+      {
+        "column": "public.lineitem.l_receiptdate",
+        "is_pk_fk": false,
+        "orig_mcv": 16,
+        "syn_mcv": 100,
+        "common": 9,
+        "rel_error_pct": 8.7933
+      },
+      {
+        "column": "public.lineitem.l_shipdate",
+        "is_pk_fk": false,
+        "orig_mcv": 18,
+        "syn_mcv": 100,
+        "common": 13,
+        "rel_error_pct": 8.59
+      },
+      {
+        "column": "public.lineitem.l_commitdate",
+        "is_pk_fk": false,
+        "orig_mcv": 17,
+        "syn_mcv": 100,
+        "common": 12,
+        "rel_error_pct": 8.1467
+      },
+      {
+        "column": "public.part.p_brand",
+        "is_pk_fk": false,
+        "orig_mcv": 25,
+        "syn_mcv": 25,
+        "common": 25,
+        "rel_error_pct": 6.4467
+      },
+      {
+        "column": "public.orders.o_orderdate",
+        "is_pk_fk": false,
+        "orig_mcv": 14,
+        "syn_mcv": 50,
+        "common": 7,
+        "rel_error_pct": 4.61
+      },
+      {
+        "column": "public.part.p_size",
+        "is_pk_fk": false,
+        "orig_mcv": 50,
+        "syn_mcv": 50,
+        "common": 50,
+        "rel_error_pct": 4.5733
+      },
+      {
+        "column": "public.orders.o_orderpriority",
+        "is_pk_fk": false,
+        "orig_mcv": 5,
+        "syn_mcv": 5,
+        "common": 5,
+        "rel_error_pct": 3.7467
+      },
+      {
+        "column": "public.lineitem.l_quantity",
+        "is_pk_fk": false,
+        "orig_mcv": 50,
+        "syn_mcv": 50,
+        "common": 50,
+        "rel_error_pct": 3.4
+      },
+      {
+        "column": "public.customer.c_nationkey",
+        "is_pk_fk": true,
+        "orig_mcv": 25,
+        "syn_mcv": 25,
+        "common": 25,
+        "rel_error_pct": 3.0867
+      },
+      {
+        "column": "public.supplier.s_nationkey",
+        "is_pk_fk": true,
+        "orig_mcv": 25,
+        "syn_mcv": 25,
+        "common": 25,
+        "rel_error_pct": 2.7267
+      },
+      {
+        "column": "public.lineitem.l_tax",
+        "is_pk_fk": false,
+        "orig_mcv": 9,
+        "syn_mcv": 9,
+        "common": 9,
+        "rel_error_pct": 1.9533
+      },
+      {
+        "column": "public.lineitem.l_discount",
+        "is_pk_fk": false,
+        "orig_mcv": 11,
+        "syn_mcv": 11,
+        "common": 11,
+        "rel_error_pct": 1.66
+      },
+      {
+        "column": "public.customer.c_mktsegment",
+        "is_pk_fk": false,
+        "orig_mcv": 5,
+        "syn_mcv": 5,
+        "common": 5,
+        "rel_error_pct": 1.0
+      },
+      {
+        "column": "public.part.p_type",
+        "is_pk_fk": false,
+        "orig_mcv": 3,
+        "syn_mcv": 4,
+        "common": 3,
+        "rel_error_pct": 1.0
+      },
+      {
+        "column": "public.part.p_comment",
+        "is_pk_fk": false,
+        "orig_mcv": 100,
+        "syn_mcv": 94,
+        "common": 94,
+        "rel_error_pct": 0.9133
+      },
+      {
+        "column": "public.orders.o_clerk",
+        "is_pk_fk": false,
+        "orig_mcv": 15,
+        "syn_mcv": 26,
+        "common": 11,
+        "rel_error_pct": 0.8167
+      },
+      {
+        "column": "public.part.p_mfgr",
+        "is_pk_fk": false,
+        "orig_mcv": 5,
+        "syn_mcv": 5,
+        "common": 5,
+        "rel_error_pct": 0.6333
+      },
+      {
+        "column": "public.lineitem.l_returnflag",
+        "is_pk_fk": false,
+        "orig_mcv": 3,
+        "syn_mcv": 3,
+        "common": 3,
+        "rel_error_pct": 0.58
+      },
+      {
+        "column": "public.lineitem.l_linestatus",
+        "is_pk_fk": false,
+        "orig_mcv": 2,
+        "syn_mcv": 2,
+        "common": 2,
+        "rel_error_pct": 0.4867
+      },
+      {
+        "column": "public.orders.o_orderstatus",
+        "is_pk_fk": false,
+        "orig_mcv": 3,
+        "syn_mcv": 3,
+        "common": 3,
+        "rel_error_pct": 0.4533
+      },
+      {
+        "column": "public.partsupp.ps_availqty",
+        "is_pk_fk": false,
+        "orig_mcv": 9,
+        "syn_mcv": 17,
+        "common": 8,
+        "rel_error_pct": 0.38
+      },
+      {
+        "column": "public.part.p_retailprice",
+        "is_pk_fk": false,
+        "orig_mcv": 12,
+        "syn_mcv": 10,
+        "common": 8,
+        "rel_error_pct": 0.19
+      },
+      {
+        "column": "public.lineitem.l_comment",
+        "is_pk_fk": false,
+        "orig_mcv": 6,
+        "syn_mcv": 3,
+        "common": 3,
+        "rel_error_pct": 0.0667
+      },
+      {
+        "column": "public.nation.n_regionkey",
+        "is_pk_fk": true,
+        "orig_mcv": 5,
+        "syn_mcv": 5,
+        "common": 5,
+        "rel_error_pct": 0.0
+      },
+      {
+        "column": "public.orders.o_shippriority",
+        "is_pk_fk": false,
+        "orig_mcv": 1,
+        "syn_mcv": 1,
+        "common": 1,
+        "rel_error_pct": 0.0
+      }
+    ]
+  },
+  "fig9": {
+    "summary": {
+      "1%": {
+        "count": 21,
+        "mean_pct": 5.07,
+        "std_pct": 4.48,
+        "min_pct": 0.0,
+        "max_pct": 15.03
+      },
+      "5%": {
+        "count": 26,
+        "mean_pct": 1.55,
+        "std_pct": 1.92,
+        "min_pct": 0.0,
+        "max_pct": 6.31
+      },
+      "10%": {
+        "count": 27,
+        "mean_pct": 1.15,
+        "std_pct": 1.21,
+        "min_pct": 0.0,
+        "max_pct": 3.92
+      },
+      "20%": {
+        "count": 28,
+        "mean_pct": 0.78,
+        "std_pct": 0.75,
+        "min_pct": 0.0,
+        "max_pct": 2.39
+      },
+      "50%": {
+        "count": 31,
+        "mean_pct": 0.51,
+        "std_pct": 1.37,
+        "min_pct": 0.0,
+        "max_pct": 7.67
+      }
+    },
+    "summary_non_pk_fk": {
+      "1%": {
+        "count": 11,
+        "mean_pct": 8.19,
+        "std_pct": 3.64,
+        "min_pct": 2.59,
+        "max_pct": 15.03
+      },
+      "5%": {
+        "count": 13,
+        "mean_pct": 2.74,
+        "std_pct": 2.12,
+        "min_pct": 0.72,
+        "max_pct": 6.31
+      },
+      "10%": {
+        "count": 14,
+        "mean_pct": 1.81,
+        "std_pct": 1.26,
+        "min_pct": 0.06,
+        "max_pct": 3.92
+      },
+      "20%": {
+        "count": 15,
+        "mean_pct": 1.06,
+        "std_pct": 0.54,
+        "min_pct": 0.06,
+        "max_pct": 2.15
+      },
+      "50%": {
+        "count": 15,
+        "mean_pct": 0.48,
+        "std_pct": 0.34,
+        "min_pct": 0.08,
+        "max_pct": 1.1
+      }
+    },
+    "summary_exclude_100": {
+      "1%": {
+        "count": 21,
+        "mean_pct": 5.07,
+        "std_pct": 4.48,
+        "min_pct": 0.0,
+        "max_pct": 15.03
+      },
+      "5%": {
+        "count": 26,
+        "mean_pct": 1.55,
+        "std_pct": 1.92,
+        "min_pct": 0.0,
+        "max_pct": 6.31
+      },
+      "10%": {
+        "count": 27,
+        "mean_pct": 1.15,
+        "std_pct": 1.21,
+        "min_pct": 0.0,
+        "max_pct": 3.92
+      },
+      "20%": {
+        "count": 28,
+        "mean_pct": 0.78,
+        "std_pct": 0.75,
+        "min_pct": 0.0,
+        "max_pct": 2.39
+      },
+      "50%": {
+        "count": 31,
+        "mean_pct": 0.51,
+        "std_pct": 1.37,
+        "min_pct": 0.0,
+        "max_pct": 7.67
+      }
+    },
+    "summary_non_pk_fk_exclude_100": {
+      "1%": {
+        "count": 11,
+        "mean_pct": 8.19,
+        "std_pct": 3.64,
+        "min_pct": 2.59,
+        "max_pct": 15.03
+      },
+      "5%": {
+        "count": 13,
+        "mean_pct": 2.74,
+        "std_pct": 2.12,
+        "min_pct": 0.72,
+        "max_pct": 6.31
+      },
+      "10%": {
+        "count": 14,
+        "mean_pct": 1.81,
+        "std_pct": 1.26,
+        "min_pct": 0.06,
+        "max_pct": 3.92
+      },
+      "20%": {
+        "count": 15,
+        "mean_pct": 1.06,
+        "std_pct": 0.54,
+        "min_pct": 0.06,
+        "max_pct": 2.15
+      },
+      "50%": {
+        "count": 15,
+        "mean_pct": 0.48,
+        "std_pct": 0.34,
+        "min_pct": 0.08,
+        "max_pct": 1.1
+      }
+    },
+    "details": [
+      {
+        "table": "orders",
+        "column": "o_totalprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "5567.69",
+        "orig_count": 149999,
+        "syn_count": 172538,
+        "rel_error_pct": 15.0261,
+        "rel_error_raw_pct": 15.0261
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_supplycost",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "10.96",
+        "orig_count": 79948,
+        "syn_count": 91135,
+        "rel_error_pct": 13.9928,
+        "rel_error_raw_pct": 13.9928
+      },
+      {
+        "table": "lineitem",
+        "column": "l_receiptdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "1992-04-01",
+        "orig_count": 587520,
+        "syn_count": 639975,
+        "rel_error_pct": 8.9282,
+        "rel_error_raw_pct": 8.9282
+      },
+      {
+        "table": "lineitem",
+        "column": "l_shipdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "1992-03-17",
+        "orig_count": 587606,
+        "syn_count": 638861,
+        "rel_error_pct": 8.7227,
+        "rel_error_raw_pct": 8.7227
+      },
+      {
+        "table": "lineitem",
+        "column": "l_extendedprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "1499.47",
+        "orig_count": 599836,
+        "syn_count": 648298,
+        "rel_error_pct": 8.0792,
+        "rel_error_raw_pct": 8.0792
+      },
+      {
+        "table": "part",
+        "column": "p_retailprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "962.97",
+        "orig_count": 19970,
+        "syn_count": 21536,
+        "rel_error_pct": 7.8418,
+        "rel_error_raw_pct": 7.8418
+      },
+      {
+        "table": "lineitem",
+        "column": "l_linenumber",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "3",
+        "orig_count": 27856078,
+        "syn_count": 25719331,
+        "rel_error_pct": 7.6707,
+        "rel_error_raw_pct": 7.6707
+      },
+      {
+        "table": "supplier",
+        "column": "s_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "-891.89",
+        "orig_count": 999,
+        "syn_count": 1074,
+        "rel_error_pct": 7.5075,
+        "rel_error_raw_pct": 7.5075
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_availqty",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "100",
+        "orig_count": 79329,
+        "syn_count": 73792,
+        "rel_error_pct": 6.9798,
+        "rel_error_raw_pct": 6.9798
+      },
+      {
+        "table": "part",
+        "column": "p_retailprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "1040.98",
+        "orig_count": 99939,
+        "syn_count": 106246,
+        "rel_error_pct": 6.3108,
+        "rel_error_raw_pct": 6.3108
+      },
+      {
+        "table": "lineitem",
+        "column": "l_quantity",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "3.00",
+        "orig_count": 2398294,
+        "syn_count": 2543409,
+        "rel_error_pct": 6.0508,
+        "rel_error_raw_pct": 6.0508
+      },
+      {
+        "table": "lineitem",
+        "column": "l_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "599297",
+        "orig_count": 599858,
+        "syn_count": 564388,
+        "rel_error_pct": 5.9131,
+        "rel_error_raw_pct": 5.9131
+      },
+      {
+        "table": "orders",
+        "column": "o_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "600000",
+        "orig_count": 149999,
+        "syn_count": 141270,
+        "rel_error_pct": 5.8194,
+        "rel_error_raw_pct": 5.8194
+      },
+      {
+        "table": "lineitem",
+        "column": "l_commitdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "1992-03-24",
+        "orig_count": 584318,
+        "syn_count": 615654,
+        "rel_error_pct": 5.3628,
+        "rel_error_raw_pct": 5.3628
+      },
+      {
+        "table": "orders",
+        "column": "o_orderdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "1992-01-25",
+        "orig_count": 149677,
+        "syn_count": 142151,
+        "rel_error_pct": 5.0282,
+        "rel_error_raw_pct": 5.0282
+      },
+      {
+        "table": "lineitem",
+        "column": "l_extendedprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "4279.20",
+        "orig_count": 2999280,
+        "syn_count": 3143924,
+        "rel_error_pct": 4.8226,
+        "rel_error_raw_pct": 4.8226
+      },
+      {
+        "table": "orders",
+        "column": "o_totalprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "22242.19",
+        "orig_count": 749999,
+        "syn_count": 786136,
+        "rel_error_pct": 4.8183,
+        "rel_error_raw_pct": 4.8183
+      },
+      {
+        "table": "part",
+        "column": "p_retailprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "1099.10",
+        "orig_count": 199999,
+        "syn_count": 207838,
+        "rel_error_pct": 3.9195,
+        "rel_error_raw_pct": 3.9195
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_supplycost",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "50.92",
+        "orig_count": 399946,
+        "syn_count": 414876,
+        "rel_error_pct": 3.733,
+        "rel_error_raw_pct": 3.733
+      },
+      {
+        "table": "lineitem",
+        "column": "l_discount",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "0.01",
+        "orig_count": 5450939,
+        "syn_count": 5648689,
+        "rel_error_pct": 3.6278,
+        "rel_error_raw_pct": 3.6278
+      },
+      {
+        "table": "lineitem",
+        "column": "l_extendedprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "7887.68",
+        "orig_count": 5998583,
+        "syn_count": 6194172,
+        "rel_error_pct": 3.2606,
+        "rel_error_raw_pct": 3.2606
+      },
+      {
+        "table": "customer",
+        "column": "c_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "1%",
+        "threshold": "-889.93",
+        "orig_count": 14998,
+        "syn_count": 14610,
+        "rel_error_pct": 2.587,
+        "rel_error_raw_pct": 2.587
+      },
+      {
+        "table": "customer",
+        "column": "c_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "-449.42",
+        "orig_count": 74999,
+        "syn_count": 73112,
+        "rel_error_pct": 2.516,
+        "rel_error_raw_pct": 2.516
+      },
+      {
+        "table": "lineitem",
+        "column": "l_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "11999238",
+        "orig_count": 11997209,
+        "syn_count": 12284293,
+        "rel_error_pct": 2.3929,
+        "rel_error_raw_pct": 2.3929
+      },
+      {
+        "table": "orders",
+        "column": "o_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "12000000",
+        "orig_count": 2999999,
+        "syn_count": 3071294,
+        "rel_error_pct": 2.3765,
+        "rel_error_raw_pct": 2.3765
+      },
+      {
+        "table": "lineitem",
+        "column": "l_quantity",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "5.00",
+        "orig_count": 4798694,
+        "syn_count": 4906860,
+        "rel_error_pct": 2.2541,
+        "rel_error_raw_pct": 2.2541
+      },
+      {
+        "table": "lineitem",
+        "column": "l_receiptdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "1992-11-13",
+        "orig_count": 5988106,
+        "syn_count": 5854579,
+        "rel_error_pct": 2.2299,
+        "rel_error_raw_pct": 2.2299
+      },
+      {
+        "table": "part",
+        "column": "p_size",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "6",
+        "orig_count": 199678,
+        "syn_count": 204046,
+        "rel_error_pct": 2.1875,
+        "rel_error_raw_pct": 2.1875
+      },
+      {
+        "table": "lineitem",
+        "column": "l_quantity",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "10.00",
+        "orig_count": 10796819,
+        "syn_count": 11029447,
+        "rel_error_pct": 2.1546,
+        "rel_error_raw_pct": 2.1546
+      },
+      {
+        "table": "lineitem",
+        "column": "l_commitdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "1992-10-27",
+        "orig_count": 5976447,
+        "syn_count": 5848649,
+        "rel_error_pct": 2.1384,
+        "rel_error_raw_pct": 2.1384
+      },
+      {
+        "table": "orders",
+        "column": "o_totalprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "38748.99",
+        "orig_count": 1499999,
+        "syn_count": 1527790,
+        "rel_error_pct": 1.8527,
+        "rel_error_raw_pct": 1.8527
+      },
+      {
+        "table": "lineitem",
+        "column": "l_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "5997377",
+        "orig_count": 5998604,
+        "syn_count": 6108496,
+        "rel_error_pct": 1.832,
+        "rel_error_raw_pct": 1.832
+      },
+      {
+        "table": "lineitem",
+        "column": "l_shipdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "1992-10-28",
+        "orig_count": 5975950,
+        "syn_count": 5868787,
+        "rel_error_pct": 1.7932,
+        "rel_error_raw_pct": 1.7932
+      },
+      {
+        "table": "orders",
+        "column": "o_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "6000000",
+        "orig_count": 1499999,
+        "syn_count": 1526878,
+        "rel_error_pct": 1.7919,
+        "rel_error_raw_pct": 1.7919
+      },
+      {
+        "table": "part",
+        "column": "p_retailprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "1199.15",
+        "orig_count": 399950,
+        "syn_count": 407078,
+        "rel_error_pct": 1.7822,
+        "rel_error_raw_pct": 1.7822
+      },
+      {
+        "table": "lineitem",
+        "column": "l_shipdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "1993-06-26",
+        "orig_count": 11990254,
+        "syn_count": 11827807,
+        "rel_error_pct": 1.3548,
+        "rel_error_raw_pct": 1.3548
+      },
+      {
+        "table": "part",
+        "column": "p_size",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "3",
+        "orig_count": 79664,
+        "syn_count": 80736,
+        "rel_error_pct": 1.3457,
+        "rel_error_raw_pct": 1.3457
+      },
+      {
+        "table": "orders",
+        "column": "o_totalprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "65059.45",
+        "orig_count": 2999999,
+        "syn_count": 3040250,
+        "rel_error_pct": 1.3417,
+        "rel_error_raw_pct": 1.3417
+      },
+      {
+        "table": "lineitem",
+        "column": "l_extendedprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "15123.24",
+        "orig_count": 11997192,
+        "syn_count": 12155168,
+        "rel_error_pct": 1.3168,
+        "rel_error_raw_pct": 1.3168
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_availqty",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "501",
+        "orig_count": 399490,
+        "syn_count": 404568,
+        "rel_error_pct": 1.2711,
+        "rel_error_raw_pct": 1.2711
+      },
+      {
+        "table": "lineitem",
+        "column": "l_receiptdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "1993-07-11",
+        "orig_count": 11977380,
+        "syn_count": 11827665,
+        "rel_error_pct": 1.25,
+        "rel_error_raw_pct": 1.25
+      },
+      {
+        "table": "lineitem",
+        "column": "l_receiptdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "1992-07-15",
+        "orig_count": 2975777,
+        "syn_count": 2939145,
+        "rel_error_pct": 1.231,
+        "rel_error_raw_pct": 1.231
+      },
+      {
+        "table": "lineitem",
+        "column": "l_discount",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "0.02",
+        "orig_count": 10904209,
+        "syn_count": 11033439,
+        "rel_error_pct": 1.1851,
+        "rel_error_raw_pct": 1.1851
+      },
+      {
+        "table": "part",
+        "column": "p_size",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "11",
+        "orig_count": 399409,
+        "syn_count": 403989,
+        "rel_error_pct": 1.1467,
+        "rel_error_raw_pct": 1.1467
+      },
+      {
+        "table": "part",
+        "column": "p_size",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "26",
+        "orig_count": 999108,
+        "syn_count": 1010110,
+        "rel_error_pct": 1.1012,
+        "rel_error_raw_pct": 1.1012
+      },
+      {
+        "table": "lineitem",
+        "column": "l_commitdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "1993-06-25",
+        "orig_count": 11989981,
+        "syn_count": 11863046,
+        "rel_error_pct": 1.0587,
+        "rel_error_raw_pct": 1.0587
+      },
+      {
+        "table": "part",
+        "column": "p_retailprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "1499.45",
+        "orig_count": 999950,
+        "syn_count": 1010337,
+        "rel_error_pct": 1.0388,
+        "rel_error_raw_pct": 1.0388
+      },
+      {
+        "table": "lineitem",
+        "column": "l_shipdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "1992-06-30",
+        "orig_count": 2988375,
+        "syn_count": 2957615,
+        "rel_error_pct": 1.0293,
+        "rel_error_raw_pct": 1.0293
+      },
+      {
+        "table": "lineitem",
+        "column": "l_tax",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "0.04",
+        "orig_count": 26652188,
+        "syn_count": 26925734,
+        "rel_error_pct": 1.0264,
+        "rel_error_raw_pct": 1.0264
+      },
+      {
+        "table": "lineitem",
+        "column": "l_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "19974",
+        "orig_count": 599847,
+        "syn_count": 593967,
+        "rel_error_pct": 0.9802,
+        "rel_error_raw_pct": 0.9802
+      },
+      {
+        "table": "lineitem",
+        "column": "l_commitdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "1992-06-29",
+        "orig_count": 2987587,
+        "syn_count": 2959840,
+        "rel_error_pct": 0.9287,
+        "rel_error_raw_pct": 0.9287
+      },
+      {
+        "table": "orders",
+        "column": "o_orderdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "1993-04-26",
+        "orig_count": 2999315,
+        "syn_count": 2972361,
+        "rel_error_pct": 0.8987,
+        "rel_error_raw_pct": 0.8987
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "20000",
+        "orig_count": 79996,
+        "syn_count": 79317,
+        "rel_error_pct": 0.8488,
+        "rel_error_raw_pct": 0.8488
+      },
+      {
+        "table": "lineitem",
+        "column": "l_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "2999651",
+        "orig_count": 2999297,
+        "syn_count": 3024168,
+        "rel_error_pct": 0.8292,
+        "rel_error_raw_pct": 0.8292
+      },
+      {
+        "table": "part",
+        "column": "p_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "20000",
+        "orig_count": 19999,
+        "syn_count": 19835,
+        "rel_error_pct": 0.82,
+        "rel_error_raw_pct": 0.82
+      },
+      {
+        "table": "orders",
+        "column": "o_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "3000000",
+        "orig_count": 749999,
+        "syn_count": 756066,
+        "rel_error_pct": 0.8089,
+        "rel_error_raw_pct": 0.8089
+      },
+      {
+        "table": "orders",
+        "column": "o_orderdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "1992-04-30",
+        "orig_count": 747545,
+        "syn_count": 741655,
+        "rel_error_pct": 0.7879,
+        "rel_error_raw_pct": 0.7879
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_availqty",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "1002",
+        "orig_count": 799652,
+        "syn_count": 793415,
+        "rel_error_pct": 0.78,
+        "rel_error_raw_pct": 0.78
+      },
+      {
+        "table": "customer",
+        "column": "c_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "1201.49",
+        "orig_count": 299999,
+        "syn_count": 297752,
+        "rel_error_pct": 0.749,
+        "rel_error_raw_pct": 0.749
+      },
+      {
+        "table": "supplier",
+        "column": "s_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "5%",
+        "threshold": "-439.19",
+        "orig_count": 4999,
+        "syn_count": 4963,
+        "rel_error_pct": 0.7201,
+        "rel_error_raw_pct": 0.7201
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_supplycost",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "200.60",
+        "orig_count": 1599979,
+        "syn_count": 1611217,
+        "rel_error_pct": 0.7024,
+        "rel_error_raw_pct": 0.7024
+      },
+      {
+        "table": "customer",
+        "column": "c_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "1",
+        "orig_count": 59916,
+        "syn_count": 60324,
+        "rel_error_pct": 0.681,
+        "rel_error_raw_pct": 0.681
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_supplycost",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "100.77",
+        "orig_count": 799918,
+        "syn_count": 805063,
+        "rel_error_pct": 0.6432,
+        "rel_error_raw_pct": 0.6432
+      },
+      {
+        "table": "lineitem",
+        "column": "l_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "1001",
+        "orig_count": 599713,
+        "syn_count": 603568,
+        "rel_error_pct": 0.6428,
+        "rel_error_raw_pct": 0.6428
+      },
+      {
+        "table": "lineitem",
+        "column": "l_tax",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "0.01",
+        "orig_count": 6664306,
+        "syn_count": 6704436,
+        "rel_error_pct": 0.6022,
+        "rel_error_raw_pct": 0.6022
+      },
+      {
+        "table": "lineitem",
+        "column": "l_quantity",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "26.00",
+        "orig_count": 29991703,
+        "syn_count": 29813070,
+        "rel_error_pct": 0.5956,
+        "rel_error_raw_pct": 0.5956
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "1000",
+        "orig_count": 79920,
+        "syn_count": 80395,
+        "rel_error_pct": 0.5943,
+        "rel_error_raw_pct": 0.5943
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_supplycost",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "500.40",
+        "orig_count": 3999929,
+        "syn_count": 3976348,
+        "rel_error_pct": 0.5895,
+        "rel_error_raw_pct": 0.5895
+      },
+      {
+        "table": "supplier",
+        "column": "s_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "1",
+        "orig_count": 3934,
+        "syn_count": 3911,
+        "rel_error_pct": 0.5846,
+        "rel_error_raw_pct": 0.5846
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_availqty",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "4999",
+        "orig_count": 3999401,
+        "syn_count": 4019971,
+        "rel_error_pct": 0.5143,
+        "rel_error_raw_pct": 0.5143
+      },
+      {
+        "table": "customer",
+        "column": "c_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "2",
+        "orig_count": 119757,
+        "syn_count": 120353,
+        "rel_error_pct": 0.4977,
+        "rel_error_raw_pct": 0.4977
+      },
+      {
+        "table": "orders",
+        "column": "o_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "15004",
+        "orig_count": 149996,
+        "syn_count": 149311,
+        "rel_error_pct": 0.4567,
+        "rel_error_raw_pct": 0.4567
+      },
+      {
+        "table": "lineitem",
+        "column": "l_extendedprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "36715.00",
+        "orig_count": 29992962,
+        "syn_count": 29858840,
+        "rel_error_pct": 0.4472,
+        "rel_error_raw_pct": 0.4472
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "100000",
+        "orig_count": 399996,
+        "syn_count": 398267,
+        "rel_error_pct": 0.4323,
+        "rel_error_raw_pct": 0.4323
+      },
+      {
+        "table": "supplier",
+        "column": "s_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "4521.11",
+        "orig_count": 49999,
+        "syn_count": 50199,
+        "rel_error_pct": 0.4,
+        "rel_error_raw_pct": 0.4
+      },
+      {
+        "table": "supplier",
+        "column": "s_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "2",
+        "orig_count": 7941,
+        "syn_count": 7972,
+        "rel_error_pct": 0.3904,
+        "rel_error_raw_pct": 0.3904
+      },
+      {
+        "table": "customer",
+        "column": "c_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "5",
+        "orig_count": 299527,
+        "syn_count": 300676,
+        "rel_error_pct": 0.3836,
+        "rel_error_raw_pct": 0.3836
+      },
+      {
+        "table": "lineitem",
+        "column": "l_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "100070",
+        "orig_count": 2999301,
+        "syn_count": 2988236,
+        "rel_error_pct": 0.3689,
+        "rel_error_raw_pct": 0.3689
+      },
+      {
+        "table": "customer",
+        "column": "c_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "15000",
+        "orig_count": 14999,
+        "syn_count": 14945,
+        "rel_error_pct": 0.36,
+        "rel_error_raw_pct": 0.36
+      },
+      {
+        "table": "customer",
+        "column": "c_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "99.84",
+        "orig_count": 149999,
+        "syn_count": 150504,
+        "rel_error_pct": 0.3367,
+        "rel_error_raw_pct": 0.3367
+      },
+      {
+        "table": "lineitem",
+        "column": "l_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "5000",
+        "orig_count": 2998800,
+        "syn_count": 3008327,
+        "rel_error_pct": 0.3177,
+        "rel_error_raw_pct": 0.3177
+      },
+      {
+        "table": "lineitem",
+        "column": "l_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "10003",
+        "orig_count": 5998359,
+        "syn_count": 6017192,
+        "rel_error_pct": 0.314,
+        "rel_error_raw_pct": 0.314
+      },
+      {
+        "table": "orders",
+        "column": "o_orderdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "1995-04-17",
+        "orig_count": 7495248,
+        "syn_count": 7518598,
+        "rel_error_pct": 0.3115,
+        "rel_error_raw_pct": 0.3115
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "5000",
+        "orig_count": 399920,
+        "syn_count": 401134,
+        "rel_error_pct": 0.3036,
+        "rel_error_raw_pct": 0.3036
+      },
+      {
+        "table": "lineitem",
+        "column": "l_shipdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "1995-06-17",
+        "orig_count": 29973366,
+        "syn_count": 30062380,
+        "rel_error_pct": 0.297,
+        "rel_error_raw_pct": 0.297
+      },
+      {
+        "table": "orders",
+        "column": "o_totalprice",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "144240.43",
+        "orig_count": 7499998,
+        "syn_count": 7521602,
+        "rel_error_pct": 0.2881,
+        "rel_error_raw_pct": 0.2881
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "10000",
+        "orig_count": 799920,
+        "syn_count": 802143,
+        "rel_error_pct": 0.2779,
+        "rel_error_raw_pct": 0.2779
+      },
+      {
+        "table": "customer",
+        "column": "c_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "4491.65",
+        "orig_count": 749998,
+        "syn_count": 752034,
+        "rel_error_pct": 0.2715,
+        "rel_error_raw_pct": 0.2715
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "200000",
+        "orig_count": 799996,
+        "syn_count": 797877,
+        "rel_error_pct": 0.2649,
+        "rel_error_raw_pct": 0.2649
+      },
+      {
+        "table": "lineitem",
+        "column": "l_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "200047",
+        "orig_count": 5998593,
+        "syn_count": 5984070,
+        "rel_error_pct": 0.2421,
+        "rel_error_raw_pct": 0.2421
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_availqty",
+        "data_type": "integer",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "2000",
+        "orig_count": 1599264,
+        "syn_count": 1595550,
+        "rel_error_pct": 0.2322,
+        "rel_error_raw_pct": 0.2322
+      },
+      {
+        "table": "orders",
+        "column": "o_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "30000000",
+        "orig_count": 7499999,
+        "syn_count": 7516670,
+        "rel_error_pct": 0.2223,
+        "rel_error_raw_pct": 0.2223
+      },
+      {
+        "table": "lineitem",
+        "column": "l_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "20007",
+        "orig_count": 11996901,
+        "syn_count": 12022673,
+        "rel_error_pct": 0.2148,
+        "rel_error_raw_pct": 0.2148
+      },
+      {
+        "table": "supplier",
+        "column": "s_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "105.87",
+        "orig_count": 9999,
+        "syn_count": 9979,
+        "rel_error_pct": 0.2,
+        "rel_error_raw_pct": 0.2
+      },
+      {
+        "table": "supplier",
+        "column": "s_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "5",
+        "orig_count": 19971,
+        "syn_count": 20009,
+        "rel_error_pct": 0.1903,
+        "rel_error_raw_pct": 0.1903
+      },
+      {
+        "table": "lineitem",
+        "column": "l_orderkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "29993285",
+        "orig_count": 29993021,
+        "syn_count": 30049701,
+        "rel_error_pct": 0.189,
+        "rel_error_raw_pct": 0.189
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "20000",
+        "orig_count": 1599920,
+        "syn_count": 1602753,
+        "rel_error_pct": 0.1771,
+        "rel_error_raw_pct": 0.1771
+      },
+      {
+        "table": "part",
+        "column": "p_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "100000",
+        "orig_count": 99999,
+        "syn_count": 99835,
+        "rel_error_pct": 0.164,
+        "rel_error_raw_pct": 0.164
+      },
+      {
+        "table": "orders",
+        "column": "o_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "299683",
+        "orig_count": 2999986,
+        "syn_count": 2996235,
+        "rel_error_pct": 0.125,
+        "rel_error_raw_pct": 0.125
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "400000",
+        "orig_count": 1599996,
+        "syn_count": 1598064,
+        "rel_error_pct": 0.1208,
+        "rel_error_raw_pct": 0.1208
+      },
+      {
+        "table": "supplier",
+        "column": "s_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "12",
+        "orig_count": 48097,
+        "syn_count": 48152,
+        "rel_error_pct": 0.1144,
+        "rel_error_raw_pct": 0.1144
+      },
+      {
+        "table": "lineitem",
+        "column": "l_discount",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "0.05",
+        "orig_count": 27264392,
+        "syn_count": 27233666,
+        "rel_error_pct": 0.1127,
+        "rel_error_raw_pct": 0.1127
+      },
+      {
+        "table": "lineitem",
+        "column": "l_receiptdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "1995-07-03",
+        "orig_count": 29986299,
+        "syn_count": 30018722,
+        "rel_error_pct": 0.1081,
+        "rel_error_raw_pct": 0.1081
+      },
+      {
+        "table": "customer",
+        "column": "c_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "12",
+        "orig_count": 721075,
+        "syn_count": 720378,
+        "rel_error_pct": 0.0967,
+        "rel_error_raw_pct": 0.0967
+      },
+      {
+        "table": "lineitem",
+        "column": "l_commitdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "50%",
+        "threshold": "1995-06-16",
+        "orig_count": 29974614,
+        "syn_count": 29999728,
+        "rel_error_pct": 0.0838,
+        "rel_error_raw_pct": 0.0838
+      },
+      {
+        "table": "part",
+        "column": "p_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "200000",
+        "orig_count": 199999,
+        "syn_count": 199835,
+        "rel_error_pct": 0.082,
+        "rel_error_raw_pct": 0.082
+      },
+      {
+        "table": "lineitem",
+        "column": "l_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "400159",
+        "orig_count": 11997186,
+        "syn_count": 11987930,
+        "rel_error_pct": 0.0772,
+        "rel_error_raw_pct": 0.0772
+      },
+      {
+        "table": "customer",
+        "column": "c_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "75000",
+        "orig_count": 74999,
+        "syn_count": 74945,
+        "rel_error_pct": 0.072,
+        "rel_error_raw_pct": 0.072
+      },
+      {
+        "table": "orders",
+        "column": "o_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "149962",
+        "orig_count": 1499976,
+        "syn_count": 1498917,
+        "rel_error_pct": 0.0706,
+        "rel_error_raw_pct": 0.0706
+      },
+      {
+        "table": "supplier",
+        "column": "s_acctbal",
+        "data_type": "numeric",
+        "is_pk_fk": false,
+        "selectivity_pct": "20%",
+        "threshold": "1221.50",
+        "orig_count": 19999,
+        "syn_count": 19987,
+        "rel_error_pct": 0.06,
+        "rel_error_raw_pct": 0.06
+      },
+      {
+        "table": "orders",
+        "column": "o_orderdate",
+        "data_type": "date",
+        "is_pk_fk": false,
+        "selectivity_pct": "10%",
+        "threshold": "1992-08-28",
+        "orig_count": 1495425,
+        "syn_count": 1496311,
+        "rel_error_pct": 0.0592,
+        "rel_error_raw_pct": 0.0592
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "1000000",
+        "orig_count": 3999996,
+        "syn_count": 3997646,
+        "rel_error_pct": 0.0588,
+        "rel_error_raw_pct": 0.0588
+      },
+      {
+        "table": "orders",
+        "column": "o_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "75008",
+        "orig_count": 749988,
+        "syn_count": 750407,
+        "rel_error_pct": 0.0559,
+        "rel_error_raw_pct": 0.0559
+      },
+      {
+        "table": "lineitem",
+        "column": "l_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "50006",
+        "orig_count": 29992422,
+        "syn_count": 30007322,
+        "rel_error_pct": 0.0497,
+        "rel_error_raw_pct": 0.0497
+      },
+      {
+        "table": "part",
+        "column": "p_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "400000",
+        "orig_count": 399999,
+        "syn_count": 399835,
+        "rel_error_pct": 0.041,
+        "rel_error_raw_pct": 0.041
+      },
+      {
+        "table": "customer",
+        "column": "c_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "150000",
+        "orig_count": 149999,
+        "syn_count": 149945,
+        "rel_error_pct": 0.036,
+        "rel_error_raw_pct": 0.036
+      },
+      {
+        "table": "partsupp",
+        "column": "ps_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "50000",
+        "orig_count": 3999920,
+        "syn_count": 4001220,
+        "rel_error_pct": 0.0325,
+        "rel_error_raw_pct": 0.0325
+      },
+      {
+        "table": "lineitem",
+        "column": "l_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "1000264",
+        "orig_count": 29993007,
+        "syn_count": 29983558,
+        "rel_error_pct": 0.0315,
+        "rel_error_raw_pct": 0.0315
+      },
+      {
+        "table": "orders",
+        "column": "o_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "749636",
+        "orig_count": 7499993,
+        "syn_count": 7498541,
+        "rel_error_pct": 0.0194,
+        "rel_error_raw_pct": 0.0194
+      },
+      {
+        "table": "customer",
+        "column": "c_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "300000",
+        "orig_count": 299999,
+        "syn_count": 299945,
+        "rel_error_pct": 0.018,
+        "rel_error_raw_pct": 0.018
+      },
+      {
+        "table": "part",
+        "column": "p_partkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "1000000",
+        "orig_count": 999999,
+        "syn_count": 999835,
+        "rel_error_pct": 0.0164,
+        "rel_error_raw_pct": 0.0164
+      },
+      {
+        "table": "customer",
+        "column": "c_custkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "750000",
+        "orig_count": 749999,
+        "syn_count": 749945,
+        "rel_error_pct": 0.0072,
+        "rel_error_raw_pct": 0.0072
+      },
+      {
+        "table": "nation",
+        "column": "n_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "1",
+        "orig_count": 1,
+        "syn_count": 1,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "nation",
+        "column": "n_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "2",
+        "orig_count": 2,
+        "syn_count": 2,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "nation",
+        "column": "n_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "4",
+        "orig_count": 4,
+        "syn_count": 4,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "nation",
+        "column": "n_nationkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "12",
+        "orig_count": 12,
+        "syn_count": 12,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "nation",
+        "column": "n_regionkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "2",
+        "orig_count": 10,
+        "syn_count": 10,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "region",
+        "column": "r_regionkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "2",
+        "orig_count": 2,
+        "syn_count": 2,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "supplier",
+        "column": "s_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "1%",
+        "threshold": "1000",
+        "orig_count": 999,
+        "syn_count": 999,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "supplier",
+        "column": "s_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "5%",
+        "threshold": "5000",
+        "orig_count": 4999,
+        "syn_count": 4999,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "supplier",
+        "column": "s_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "10%",
+        "threshold": "10000",
+        "orig_count": 9999,
+        "syn_count": 9999,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "supplier",
+        "column": "s_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "20%",
+        "threshold": "20000",
+        "orig_count": 19999,
+        "syn_count": 19999,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      },
+      {
+        "table": "supplier",
+        "column": "s_suppkey",
+        "data_type": "integer",
+        "is_pk_fk": true,
+        "selectivity_pct": "50%",
+        "threshold": "50000",
+        "orig_count": 49999,
+        "syn_count": 49999,
+        "rel_error_pct": 0.0,
+        "rel_error_raw_pct": 0.0
+      }
+    ]
+  }
+}

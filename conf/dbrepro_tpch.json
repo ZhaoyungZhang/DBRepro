@@ -1,0 +1,12 @@
+{
+  "databaseConnectorConfig": {
+    "databaseIp": "127.0.0.1",
+    "databaseName": "tpch",
+    "databasePort": "5432",
+    "databasePwd": "postgres",
+    "databaseUser": "postgres"
+  },
+  "queriesDirectory": "benchmarks/tpch/queries",
+  "resultDirectory": "experiments/tpch",
+  "defaultSchemaName": "public"
+}
